@@ -1,0 +1,37 @@
+# ============================================================
+# Prompt Injection Playground — Python Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# Python >= 3.10 required
+# ============================================================
+
+# --- Core UI ---
+streamlit>=1.35.0
+
+# --- LLM Provider ---
+openai>=1.30.0
+
+# --- Data & Analysis ---
+pandas>=2.2.0
+numpy>=1.26.0
+
+# --- Visualisation ---
+plotly>=5.22.0
+
+# --- Utilities ---
+python-dotenv>=1.0.0
+tenacity>=8.3.0       # Retry logic for API calls
+tiktoken>=0.7.0       # Token counting
+
+# --- Type checking & quality (dev) ---
+# Uncomment for development:
+# mypy>=1.9.0
+# ruff>=0.4.0
+# pytest>=8.0.0
+
+
+# --- Type checking & quality (dev) ---
+# Uncomment for development:
+# mypy>=1.9.0
+# ruff>=0.4.0
+# pytest>=8.0.0
